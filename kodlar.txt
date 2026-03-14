@@ -1,0 +1,35 @@
+class hesap_makinesi:
+    def __init__(self,say1,say2):
+        self.say1=say1
+        self.say2=say2
+        self.memory =[]
+        self.liste = range(1, 10)
+
+
+    def topla(self):
+        sonuc=self.say1+self.say2
+        self.memory.append(sonuc)
+        print(sonuc)
+
+    def carp(self):
+        sonuc = self.say1 * self.say2
+        self.memory.append(sonuc)
+        print(sonuc)
+
+    def cikar(self):
+        sonuc = self.say1 - self.say2
+        self.memory.append(sonuc)
+        print(sonuc)
+    def yazdir(self,n):
+        a = self.say1
+        b = self.say2
+        for i in range(1,n):
+            sonuc='{}X{}={}"\n"'.format(a,b+i,r)
+            print(sonuc,"\n")
+            
+            r=a*(b+i)
+            
+
+
+
+
